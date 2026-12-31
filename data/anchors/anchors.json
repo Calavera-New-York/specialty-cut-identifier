@@ -1,0 +1,154 @@
+[
+ {
+  "label": "geometric/cadillac",
+  "id": "b228d7cb-ec0d-4638-9c39-0073aaef6eaf"
+ },
+ {
+  "label": "geometric/cadillac",
+  "id": "cac65aa8-ac4a-423e-b3a8-caf96ec56dca"
+ },
+ {
+  "label": "geometric/cadillac",
+  "id": "d6ea36be-c402-4055-85f0-7fa81bdeec18"
+ },
+ {
+  "label": "geometric/cadillac",
+  "id": "5116ff72-7787-40c1-a539-8432d85a97a3"
+ },
+ {
+  "label": "geometric/half_moon",
+  "id": "32b4ecfb-ff8c-4abc-9209-e9511d525af7"
+ },
+ {
+  "label": "geometric/half_moon",
+  "id": "7254468a-7338-49f3-8761-93c785ee7b10"
+ },
+ {
+  "label": "geometric/fin",
+  "id": "df860a02-ba85-4792-8122-2c1baa68ca28"
+ },
+ {
+  "label": "geometric/shield",
+  "id": "3f649546-78b4-4db4-ae8b-e55ec44f25f3"
+ },
+ {
+  "label": "geometric/shield",
+  "id": "0546ac51-8d43-4ebd-b480-6983e6fc7cdb"
+ },
+ {
+  "label": "object/coffin",
+  "id": "c2d2bec4-1f89-4a98-8266-ab55049b3489"
+ },
+ {
+  "label": "geometric/kite",
+  "id": "0873a6bf-3b9d-4275-87fe-545a3818afa1"
+ },
+ {
+  "label": "geometric/kite",
+  "id": "ed2fd56a-d791-4e01-a2f1-01fcf40f3dcc"
+ },
+ {
+  "label": "geometric/pentagon",
+  "id": "c4ed2605-6c05-44fc-a693-a0885fadb1ed"
+ },
+ {
+  "label": "geometric/bullet",
+  "id": "a3ce0b8d-eaa5-44ad-a38c-27820c7054e6"
+ },
+ {
+  "label": "standard/pear",
+  "id": "a2d69c7b-31bf-4514-b75b-dabde06f35ad"
+ },
+ {
+  "label": "geometric/scalloped_oval",
+  "id": "2fc19bbf-fc09-4fc7-a90d-4b8811c1c2f3"
+ },
+ {
+  "label": "geometric/scalloped_oval",
+  "id": "76212bea-4e3a-4629-8061-f11709e6deba"
+ },
+ {
+  "label": "plant/flower",
+  "id": "8f582ce7-e418-4274-b7c4-b596c3e465dc"
+ },
+ {
+  "label": "plant/flower",
+  "id": "0af20681-a64f-4553-830e-7753798768eb"
+ },
+ {
+  "label": "plant/leaf",
+  "id": "bbfeb756-ed6c-4885-87b1-c3a80170d182"
+ },
+ {
+  "label": "plant/leaf",
+  "id": "c9681f41-50a8-465f-923f-0965588557c9"
+ },
+ {
+  "label": "geometric/parallelogram",
+  "id": "b77b8072-918d-46cf-81e8-57c69a9e1eb3"
+ },
+ {
+  "label": "geometric/parallelogram",
+  "id": "e7c6d9f8-68c6-4b8a-ad33-278331175acb"
+ },
+ {
+  "label": "standard/marquise",
+  "id": "5e428a5e-9c82-4704-b719-e1714dcda49a"
+ },
+ {
+  "label": "geometric/long_hexagon",
+  "id": "726e338d-130f-45a3-bf9b-07dc9ed4676b"
+ },
+ {
+  "label": "geometric/long_octagon",
+  "id": "ada2aa9c-0398-4bd9-8b98-4d475857be93"
+ },
+ {
+  "label": "standard/oval",
+  "id": "ac207b15-e371-495f-9e35-f8a21a155239"
+ },
+ {
+  "label": "standard/oval",
+  "id": "eebd2ab0-0938-4c7a-97da-33e1a08a093c"
+ },
+ {
+  "label": "standard/round",
+  "id": "9667c0a7-4d0d-4b9e-881c-f2cb00bdb3a3"
+ },
+ {
+  "label": "standard/round",
+  "id": "dc64a1fc-b3c1-4295-a419-7285c505ff1e"
+ },
+ {
+  "label": "symbol/quatrefoil",
+  "id": "c646f2cd-1fdc-4da0-8460-f9da4bb9b7d0"
+ },
+ {
+  "label": "symbol/trefoil",
+  "id": "19e967b7-9669-4282-b7ba-28206c81bd45"
+ },
+ {
+  "label": "symbol/trefoil",
+  "id": "ee3e9d11-79e3-4756-98e3-0ec4d481c845"
+ },
+ {
+  "label": "symbol/trefoil",
+  "id": "087cd398-1c20-40e7-ab3e-560c29188d83"
+ },
+ {
+  "label": "symbol/club",
+  "id": "2e688ba8-17e4-46dc-992f-1bc8e82e9be0"
+ },
+ {
+  "label": "letter/g",
+  "id": "84117390-f589-4967-b6a1-62e797005f6f"
+ },
+ {
+  "label": "object/ring",
+  "id": "ee21e926-382b-441a-b83c-3f69dd3e3ecd"
+ },
+ {
+  "label": "object/ring",
+  "id": "30aa1dad-d539-4612-b41a-63cf95c5fbef"
+ }
+]

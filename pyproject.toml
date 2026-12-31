@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "specialty-cut"
+version = "0.1.0"
+description = "Names the shape of specialty-cut diamonds from their catalogue photo"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy", "pillow", "onnxruntime"]
+
+[project.optional-dependencies]
+train = ["torch", "timm", "scikit-learn", "onnx"]
+
+[project.scripts]
+specialty-cut = "specialty_cut.cli:main"
+
+[tool.setuptools]
+packages = ["specialty_cut"]
+
+[tool.setuptools.package-data]
+specialty_cut = ["model/*"]
